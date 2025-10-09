@@ -1,0 +1,71 @@
+body {
+  background-color: #f2f5ff;
+  font-family: "Khmer OS Battambang", Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.card {
+  background-color: white;
+  width: 350px;
+  margin: 50px auto;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0px 0px 15px rgba(0,0,0,0.1);
+}
+
+.card img.logo {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+.title {
+  color: #0044cc;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.subtitle {
+  color: #0073e6;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.profile {
+  width: 120px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+table {
+  text-align: left;
+  margin: 20px auto;
+  font-size: 14px;
+  color: #000;
+}
+
+td {
+  padding: 4px 10px;
+  vertical-align: top;
+}
+
+.button {
+  background-color: #2ecc40;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #27ae60;
+}
+
+.expire {
+  color: gray;
+  font-size: 12px;
+}
